@@ -103,6 +103,22 @@ body:has(.hero-editorial)>.shell:first-child .nav:after{content:'';position:abso
 .visual-data .data-chart:before{bottom:15%;transform:rotate(-18deg)}.visual-data .data-chart:after{bottom:35%;transform:rotate(10deg);background:white}
 .visual-data h3{display:none}
 
+.visual-yachts,.visual-confectionery{display:flex;flex-direction:column;justify-content:flex-end;padding:28px;color:var(--white)}
+.visual-yachts{background:#304d64}
+.visual-yachts:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#ffffff10,transparent 45%,#152e47b8),repeating-linear-gradient(0deg,transparent 0 59px,#ffffff14 60px);z-index:-1}
+.visual-yachts h3,.visual-confectionery h3{position:relative;z-index:2;font:800 clamp(52px,5.7vw,86px)/.86 var(--display);letter-spacing:-.06em;text-transform:uppercase;margin:0 0 24px}
+.visual-project-number{position:absolute;top:20px;right:24px;font:700 12px/1 var(--body);letter-spacing:.13em}
+.visual-caption{position:relative;z-index:2;border-top:1px solid currentColor;padding-top:12px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.yacht-outline{position:absolute;left:8%;right:5%;top:20%;height:34%;transform:rotate(-5deg)}
+.yacht-deck{position:absolute;left:29%;right:16%;bottom:32%;height:43%;border:3px solid #dfeaf1;border-bottom:0;clip-path:polygon(9% 100%,24% 20%,74% 20%,100% 100%);background:repeating-linear-gradient(90deg,transparent 0 18%,#dfeaf188 18% 19%,transparent 19% 34%)}
+.yacht-hull{position:absolute;left:0;right:0;bottom:0;height:39%;background:#e8eae7;clip-path:polygon(0 10%,100% 10%,88% 85%,27% 100%,8% 68%)}
+.visual-confectionery{background:#8c3d56}
+.visual-confectionery:before{content:'';position:absolute;inset:0;background:linear-gradient(145deg,#cf819a55,transparent 55%),linear-gradient(0deg,#4b1f3ab8,transparent 65%);z-index:-1}
+.confectionery-rings{position:absolute;top:10%;right:8%;width:58%;aspect-ratio:1;transform:rotate(-13deg)}
+.confectionery-rings span{position:absolute;inset:0;border:21px solid #efc3c4;border-radius:50%;box-shadow:16px 18px 0 #572d4c77}
+.confectionery-rings span:nth-child(2){inset:20%;border-width:17px;border-color:#72354e;box-shadow:none}
+.confectionery-rings span:nth-child(3){inset:42%;border-width:0;background:#efc3c4;box-shadow:none}
+
 .about-section{background:var(--ink);color:var(--white);overflow:hidden}
 .about-layout{display:grid;grid-template-columns:minmax(0,45%) minmax(0,1fr);gap:6%;align-items:center}
 .about-photo-stack{position:relative;height:670px}
@@ -156,6 +172,7 @@ body:not(:has(.hero-editorial)) .nav{color:var(--ink)}
 .back:before{content:'↖︎';font-size:22px}
 .project-hero .eyebrow{color:var(--blue)}
 .project-hero h1{font-size:clamp(90px,12vw,190px);margin:30px 0 50px}
+.project-hero h1.project-hero-long{font-size:clamp(56px,8vw,126px);overflow-wrap:anywhere}
 .project-hero h1 em{color:var(--blue)}
 .project-kicker{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:16px 0;font-size:13px;font-weight:600;text-transform:uppercase}
 .project-body{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:6%;padding:70px 0 100px}
@@ -234,6 +251,7 @@ body:not(:has(.hero-editorial)) .footer{border-top:1px solid var(--ink)}
   .contact-intro{margin-bottom:35px}
   .project-hero{padding-top:48px}
   .project-hero h1{font-size:clamp(42px,9vw,76px);overflow-wrap:anywhere}
+  .project-hero h1.project-hero-long{font-size:clamp(42px,9vw,76px)}
   .project-kicker{display:block}
   .project-kicker span{display:block;margin:4px 0}
   .project-body{display:block;padding:50px 0 70px}
@@ -256,6 +274,10 @@ body:not(:has(.hero-editorial)) .footer{border-top:1px solid var(--ink)}
   .visual-electro h3{top:55px;left:16px;font-size:clamp(36px,9vw,43px);line-height:.83}
   .visual-electro .box{height:115px;padding:10px;font-size:20px}
   .visual-data:before{font-size:90px}
+  .visual-yachts,.visual-confectionery{padding:18px}
+  .visual-yachts h3,.visual-confectionery h3{font-size:clamp(42px,11vw,62px)}
+  .confectionery-rings span{border-width:14px}
+  .confectionery-rings span:nth-child(2){border-width:10px}
   .about-photo-stack{height:460px}
   .about-photo-main{height:94%}
   .about-photo-inset{border-width:7px}
