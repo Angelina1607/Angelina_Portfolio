@@ -1,6 +1,6 @@
 @import url('fonts.css');
 
-:root{--ink:#28264c;--paper:#e8eae7;--white:#fafaf9;--blue:#28264c;--orange:#a40033;--lavender:#959ec9;--slate:#4e5174;--line:#b8bac5;--display:'Roboto Condensed','Arial Narrow',Arial,sans-serif;--hero-display:'Unbounded','Golos Text',Arial,sans-serif;--body:'Golos Text',Arial,sans-serif}
+:root{--ink: rgb(40, 38, 76);--paper:#e8eae7;--white:#fafaf9;--blue:#28264c;--orange:#a40033;--lavender:#959ec9;--slate:#4e5174;--line:#b8bac5;--display:'Roboto Condensed','Arial Narrow',Arial,sans-serif;--hero-display:'Unbounded','Golos Text',Arial,sans-serif;--body:'Golos Text',Arial,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.5 var(--body)}
